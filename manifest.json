@@ -1,0 +1,20 @@
+{
+    "name": "BRIDGE Empréstimos",
+    "short_name": "BRIDGE",
+    "description": "Crédito rápido e seguro para trabalhadores, autônomos e motoristas de transporte escolar em todo o Estado de São Paulo.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#FFFFFF",
+    "theme_color": "#002B5B",
+    "lang": "pt-BR",
+    "icons": [
+        {
+            "src": "assets/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
